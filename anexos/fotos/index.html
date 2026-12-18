@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fotos de las sesiones | Anexo A, Victoria Grez</title><meta name="description" content="Fotos de las sesiones">
+<meta property="og:title" content="Fotos de las sesiones | Anexo A, Victoria Grez"><meta property="og:description" content="Fotos de las sesiones">
+<link rel="icon" href="/reglas/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#ffffff">
+<meta property="og:image" content="https://interfaces-adaptativas.vercel.app/reglas/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/anexos/estilo.css"></head>
+<body><header class="top"><div class="in"><a class="brand" href="/reglas/">Diseñar para la <span class="ia">IA</span></a><nav aria-label="Secciones"><a href="/reglas/">Reglas</a><a href="/anexos/" aria-current="page">Anexos</a><a href="/">Proyecto</a></nav></div></header>
+<main><div class="wrap"><article class="anx narrow doc">
+ <div class="migas"><a href="/anexos/">Anexo A</a><span>Anexo A.5</span></div>
+ <h1>Fotos de las sesiones</h1>
+ <p>Hice dos sesiones piloto (15 y 16 de noviembre) y ocho sesiones presenciales (19, 22 y 23 de noviembre), en la universidad y en mi casa, siempre en mi computador. Cada persona leyó las instrucciones, respondió las tres preguntas, hizo la entrega con la interfaz que generó la IA y contestó la encuesta.</p>
+<div class="fotos"><img src="/anexos/fotos/sesion_1.jpg" alt="Sesión de prueba 1: una persona usa el prototipo en el computador" loading="lazy"><img src="/anexos/fotos/sesion_2.jpg" alt="Sesión de prueba 2: una persona usa el prototipo en el computador" loading="lazy"><img src="/anexos/fotos/sesion_3.jpg" alt="Sesión de prueba 3: una persona usa el prototipo en el computador" loading="lazy"><img src="/anexos/fotos/sesion_4.jpg" alt="Sesión de prueba 4: una persona usa el prototipo en el computador" loading="lazy"><img src="/anexos/fotos/sesion_5.jpg" alt="Sesión de prueba 5: una persona usa el prototipo en el computador" loading="lazy"></div>
+<p class="nota">Todas las personas fotografiadas autorizaron publicar estas fotos. En la memoria no uso sus nombres.</p>
+ <nav class="pager" aria-label="Anexos"><a rel="prev" href="/anexos/encuesta/"><small>Anterior</small><strong>A.4 Encuesta final</strong></a><a class="sig" rel="next" href="/anexos/poster/"><small>Siguiente</small><strong>A.6 Póster de la feria</strong></a></nav>
+</article></div></main>
+<footer class="pie"><div class="wrap in"><span>Victoria Grez, memoria de título, Diseño UDD, 2026</span><span>Profesores guía: Francisco Javier Fuentes Oppliger y Francisco Javier Zamorano Urrutia</span></div></footer>
+<dialog id="zoom" aria-label="Figura ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></dialog>
+<script>
+(function(){var d=document.getElementById('zoom'),di=d.querySelector('img');
+d.querySelector('button').onclick=function(){d.close()};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+document.querySelectorAll('.marco').forEach(function(m){var im=m.querySelector('img');m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Ampliar figura');
+ function abrir(){di.src=im.src;di.alt=im.alt;d.showModal()} m.onclick=abrir;m.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}};});
+document.addEventListener('keydown',function(e){if(d.open||e.target.closest('input,textarea,.marco'))return;
+ var a=e.key==='ArrowRight'?document.querySelector('a[rel=next]'):e.key==='ArrowLeft'?document.querySelector('a[rel=prev]'):null;if(a)location.href=a.href});})();
+</script>
+</body></html>

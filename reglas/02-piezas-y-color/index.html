@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Las piezas importan más que el color | Diseñar para la IA</title><meta name="description" content="Personalizar la apariencia no es lo mismo que adaptar la experiencia.">
+<meta property="og:title" content="Las piezas importan más que el color | Diseñar para la IA"><meta property="og:description" content="Personalizar la apariencia no es lo mismo que adaptar la experiencia.">
+<link rel="icon" href="/reglas/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#ffffff">
+<meta property="og:image" content="https://interfaces-adaptativas.vercel.app/reglas/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/reglas/estilo.css"></head>
+<body><header class="top"><div class="in"><a class="brand" href="/reglas/">Diseñar para la <span class="ia">IA</span></a><nav aria-label="Secciones"><a href="/reglas/" aria-current="page">Reglas</a><a href="/anexos/">Anexos</a><a href="/">Proyecto</a></nav></div><div class="barra" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="15"><i style="width:15.4%"></i></div></header>
+<main>
+<div class="wrap"><article class="regla narrow">
+ <div class="migas"><a href="/reglas/#indice">Índice</a><span>Regla 2 de 12</span></div>
+ <a class="grp" href="/reglas/#definir"><span class="ins F" aria-hidden="true">F</span>Definir</a>
+ <span class="num" aria-hidden="true">2</span>
+ <h1>Las piezas importan más que el color</h1>
+ <p class="lead">Personalizar la apariencia no es lo mismo que adaptar la experiencia.</p>
+ <div class="cuerpo"><p>Cuando volví a dibujar las mismas interfaces con un sistema nuevo, cambiaron los colores, la tipografía y la barra lateral, pero las pantallas se leían igual. Lo que hace distinta una experiencia no estaba en los tokens, sino en cómo se combinan las moléculas y los organismos.</p><p>Recién cuando rediseñé la tarjeta de requisito, la pieza central de la tarea, la interfaz empezó a parecerse a una plataforma de entregas real: con el estado arriba y una zona para arrastrar o elegir el archivo. Una adaptación que de verdad sirva tiene que tocar la estructura de la tarea: el recorrido, la jerarquía de la información y el acompañamiento.</p></div>
+ <figure><div class="marco"><img src="/reglas/img/fig16.webp" alt="La misma interfaz dibujada con DS-01, con la primera versión de DS-03 y con DS-03 final" loading="lazy"></div><figcaption><b>Figura 16 de la memoria.</b> La misma especificación de la IA dibujada con tres sistemas. Solo cambia el sistema que la dibuja.</figcaption></figure>
+ <div class="tension" role="group" aria-label="La tensión de esta regla"><div class="a">¿Cómo se ve?</div><div class="vs">frente a</div><div class="b">¿Cómo se hace la tarea?</div></div>
+ <p class="principio">Una nueva identidad no es una nueva experiencia.</p>
+ <div class="practica"><b>En la práctica</b>Para que una adaptación se note, diseña variantes de las piezas que cambian la tarea, no otra paleta.</div>
+ <p class="fuente">En la memoria: 5.4 (Resultado 7) y 6.1.</p>
+ <nav class="pager" aria-label="Reglas"><a rel="prev" href="/reglas/01-lo-que-se-ve/"><small>Anterior</small><strong>Lo que se ve lo decide el sistema de diseño</strong></a><a class="sig" rel="next" href="/reglas/03-lo-estable/"><small>Siguiente</small><strong>Lo estable también se diseña</strong></a></nav>
+</article></div></main>
+<footer class="pie"><div class="wrap in"><span>Victoria Grez, memoria de título, Diseño UDD, 2026</span><span>Profesores guía: Francisco Javier Fuentes Oppliger y Francisco Javier Zamorano Urrutia</span></div></footer>
+<dialog id="zoom" aria-label="Figura ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></dialog>
+<script>
+(function(){var d=document.getElementById('zoom'),di=d.querySelector('img');
+d.querySelector('button').onclick=function(){d.close()};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+document.querySelectorAll('.marco').forEach(function(m){var im=m.querySelector('img');m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Ampliar figura');
+ function abrir(){di.src=im.src;di.alt=im.alt;d.showModal()} m.onclick=abrir;m.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}};});
+document.addEventListener('keydown',function(e){if(d.open||e.target.closest('input,textarea,.marco'))return;
+ var a=e.key==='ArrowRight'?document.querySelector('a[rel=next]'):e.key==='ArrowLeft'?document.querySelector('a[rel=prev]'):null;if(a)location.href=a.href});})();
+</script>
+</body></html>

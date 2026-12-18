@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cada decisión tiene un nivel | Diseñar para la IA</title><meta name="description" content="Diseñar para la IA es decidir en qué nivel va cada parte de lo que la persona ve.">
+<meta property="og:title" content="Cada decisión tiene un nivel | Diseñar para la IA"><meta property="og:description" content="Diseñar para la IA es decidir en qué nivel va cada parte de lo que la persona ve.">
+<link rel="icon" href="/reglas/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#ffffff">
+<meta property="og:image" content="https://interfaces-adaptativas.vercel.app/reglas/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/reglas/estilo.css"></head>
+<body><header class="top"><div class="in"><a class="brand" href="/reglas/">Diseñar para la <span class="ia">IA</span></a><nav aria-label="Secciones"><a href="/reglas/" aria-current="page">Reglas</a><a href="/anexos/">Anexos</a><a href="/">Proyecto</a></nav></div><div class="barra" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="38"><i style="width:38.5%"></i></div></header>
+<main>
+<div class="wrap"><article class="regla narrow">
+ <div class="migas"><a href="/reglas/#indice">Índice</a><span>Regla 5 de 12</span></div>
+ <a class="grp" href="/reglas/#delegar"><span class="ins Ac" aria-hidden="true">Ac</span>Delegar</a>
+ <span class="num" aria-hidden="true">5</span>
+ <h1>Cada decisión tiene un nivel</h1>
+ <p class="lead">Diseñar para la IA es decidir en qué nivel va cada parte de lo que la persona ve.</p>
+ <div class="cuerpo"><p>Repartí las decisiones en cuatro niveles. Lo <b>fijo</b> lo defino yo y no cambia, como la identidad y el núcleo de la tarea. Lo <b>acotado</b> lo elige la IA entre opciones que yo diseñé, como el recorrido o la densidad. Lo <b>abierto</b> lo escribe o lo decide la IA, como los títulos y los textos guía. Y lo del <b>sistema</b> se calcula y se dibuja solo, como el avance o la confirmación.</p><p>Empezó como una forma de ordenar el prototipo y terminó siendo la forma más clara de describir mi trabajo. También sirve para leer los errores: en esta pantalla, la IA puso el requisito dentro de una tarjeta, algo que mi regla no permitía.</p></div>
+ <figure><div class="marco"><img src="/reglas/img/fig07.webp" alt="Pantalla generada con cuatro marcadores y la leyenda de los cuatro niveles de gobernanza" loading="lazy"></div><figcaption><b>Figura 7 de la memoria.</b> Quién decide cada parte de una pantalla generada: cuatro niveles de gobernanza.</figcaption></figure>
+ <div class="tension" role="group" aria-label="La tensión de esta regla"><div class="a">¿Qué le dejo a la IA?</div><div class="vs">frente a</div><div class="b">¿Qué me quedo yo?</div></div>
+ <p class="principio">Fijo, acotado, abierto o del sistema: cada parte de la pantalla tiene que tener dueño.</p>
+ <div class="practica"><b>En la práctica</b>Recorre una pantalla pieza por pieza y anota quién decide cada una. Si no lo sabes, ahí falta una decisión de diseño.</div>
+ <p class="fuente">En la memoria: 3.3 y 6.8.</p>
+ <nav class="pager" aria-label="Reglas"><a rel="prev" href="/reglas/04-las-preguntas/"><small>Anterior</small><strong>Las preguntas también se diseñan</strong></a><a class="sig" rel="next" href="/reglas/06-lo-que-no-puede-fallar/"><small>Siguiente</small><strong>Lo que no puede fallar, que lo resuelva el sistema</strong></a></nav>
+</article></div></main>
+<footer class="pie"><div class="wrap in"><span>Victoria Grez, memoria de título, Diseño UDD, 2026</span><span>Profesores guía: Francisco Javier Fuentes Oppliger y Francisco Javier Zamorano Urrutia</span></div></footer>
+<dialog id="zoom" aria-label="Figura ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></dialog>
+<script>
+(function(){var d=document.getElementById('zoom'),di=d.querySelector('img');
+d.querySelector('button').onclick=function(){d.close()};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+document.querySelectorAll('.marco').forEach(function(m){var im=m.querySelector('img');m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Ampliar figura');
+ function abrir(){di.src=im.src;di.alt=im.alt;d.showModal()} m.onclick=abrir;m.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}};});
+document.addEventListener('keydown',function(e){if(d.open||e.target.closest('input,textarea,.marco'))return;
+ var a=e.key==='ArrowRight'?document.querySelector('a[rel=next]'):e.key==='ArrowLeft'?document.querySelector('a[rel=prev]'):null;if(a)location.href=a.href});})();
+</script>
+</body></html>

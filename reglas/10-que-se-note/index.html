@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Si puede adaptarse, que se note | Diseñar para la IA</title><meta name="description" content="Si la persona no encuentra la opción de adaptar, la adaptación no existe para ella.">
+<meta property="og:title" content="Si puede adaptarse, que se note | Diseñar para la IA"><meta property="og:description" content="Si la persona no encuentra la opción de adaptar, la adaptación no existe para ella.">
+<link rel="icon" href="/reglas/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#ffffff">
+<meta property="og:image" content="https://interfaces-adaptativas.vercel.app/reglas/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/reglas/estilo.css"></head>
+<body><header class="top"><div class="in"><a class="brand" href="/reglas/">Diseñar para la <span class="ia">IA</span></a><nav aria-label="Secciones"><a href="/reglas/" aria-current="page">Reglas</a><a href="/anexos/">Anexos</a><a href="/">Proyecto</a></nav></div><div class="barra" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="77"><i style="width:76.9%"></i></div></header>
+<main>
+<div class="wrap"><article class="regla narrow">
+ <div class="migas"><a href="/reglas/#indice">Índice</a><span>Regla 10 de 12</span></div>
+ <a class="grp" href="/reglas/#emerger"><span class="ins Ab" aria-hidden="true">✦</span>Dejar emerger</a>
+ <span class="num" aria-hidden="true">10</span>
+ <h1>Si puede adaptarse, que se note</h1>
+ <p class="lead">Si la persona no encuentra la opción de adaptar, la adaptación no existe para ella.</p>
+ <div class="cuerpo"><p>Todas las personas podían pedirle un cambio a la IA durante la entrega, y solo una lo hizo: la que acompañé más y leyó todo con calma. A ella le sirvió: pidió ver todo junto, revisó y entregó. Al resto, el botón para pedirlo se le perdía entre los demás elementos.</p><p>Que casi nadie pidiera un cambio admite varias lecturas: que la interfaz ya les sirviera, que no vieran el botón o que en una tarea corta prefirieran algo estable. Con estas pruebas no las puedo separar, pero sí sé que la ausencia de pedidos también es un resultado de diseño. Es la primera de las pautas de Amershi et al. (2019) para diseñar con IA: dejar claro qué puede hacer el sistema.</p></div>
+ <figure><div class="marco"><img src="/reglas/img/fig17.webp" alt="Interfaz de pasos con guía lateral que la IA armó después del pedido «No entiendo qué me piden»" loading="lazy"></div><figcaption><b>Figura 17 de la memoria.</b> Con el pedido «No entiendo qué me piden», la IA pasó de un panel a pasos con guía lateral.</figcaption></figure>
+ <div class="tension" role="group" aria-label="La tensión de esta regla"><div class="a">¿Qué puede cambiar?</div><div class="vs">frente a</div><div class="b">¿Sabe la persona que lo puede cambiar?</div></div>
+ <p class="principio">Una interfaz que puede adaptarse tiene que mostrar que puede hacerlo.</p>
+ <div class="practica"><b>En la práctica</b>Ubica y destaca la opción de adaptar. Es una decisión de diseño que se deja fija en el sistema, no la decide la IA.</div>
+ <p class="fuente">En la memoria: 5.5 y 6.6.</p>
+ <nav class="pager" aria-label="Reglas"><a rel="prev" href="/reglas/09-usando/"><small>Anterior</small><strong>Hay cosas que solo se ven usando</strong></a><a class="sig" rel="next" href="/reglas/11-no-siempre/"><small>Siguiente</small><strong>Adaptar no siempre es mejor</strong></a></nav>
+</article></div></main>
+<footer class="pie"><div class="wrap in"><span>Victoria Grez, memoria de título, Diseño UDD, 2026</span><span>Profesores guía: Francisco Javier Fuentes Oppliger y Francisco Javier Zamorano Urrutia</span></div></footer>
+<dialog id="zoom" aria-label="Figura ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></dialog>
+<script>
+(function(){var d=document.getElementById('zoom'),di=d.querySelector('img');
+d.querySelector('button').onclick=function(){d.close()};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+document.querySelectorAll('.marco').forEach(function(m){var im=m.querySelector('img');m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Ampliar figura');
+ function abrir(){di.src=im.src;di.alt=im.alt;d.showModal()} m.onclick=abrir;m.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}};});
+document.addEventListener('keydown',function(e){if(d.open||e.target.closest('input,textarea,.marco'))return;
+ var a=e.key==='ArrowRight'?document.querySelector('a[rel=next]'):e.key==='ArrowLeft'?document.querySelector('a[rel=prev]'):null;if(a)location.href=a.href});})();
+</script>
+</body></html>

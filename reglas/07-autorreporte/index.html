@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No le creas al autorreporte | Diseñar para la IA</title><meta name="description" content="Lo que la IA dice que hizo no siempre es lo que hizo.">
+<meta property="og:title" content="No le creas al autorreporte | Diseñar para la IA"><meta property="og:description" content="Lo que la IA dice que hizo no siempre es lo que hizo.">
+<link rel="icon" href="/reglas/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#ffffff">
+<meta property="og:image" content="https://interfaces-adaptativas.vercel.app/reglas/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/reglas/estilo.css"></head>
+<body><header class="top"><div class="in"><a class="brand" href="/reglas/">Diseñar para la <span class="ia">IA</span></a><nav aria-label="Secciones"><a href="/reglas/" aria-current="page">Reglas</a><a href="/anexos/">Anexos</a><a href="/">Proyecto</a></nav></div><div class="barra" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="54"><i style="width:53.8%"></i></div></header>
+<main>
+<div class="wrap"><article class="regla narrow">
+ <div class="migas"><a href="/reglas/#indice">Índice</a><span>Regla 7 de 12</span></div>
+ <a class="grp" href="/reglas/#delegar"><span class="ins Ac" aria-hidden="true">Ac</span>Delegar</a>
+ <span class="num" aria-hidden="true">7</span>
+ <h1>No le creas al autorreporte</h1>
+ <p class="lead">Lo que la IA dice que hizo no siempre es lo que hizo.</p>
+ <div class="cuerpo"><p>En P1, el modelo devolvía, junto con la interfaz, la lista de reglas que no había cumplido. En un escenario esa lista vino vacía, pero al contar a mano encontré una discrepancia.</p><p>En P2 pasó lo mismo con los cambios. Ante «me pierdo entre los requisitos», la IA dijo que había puesto una guía clara al inicio, pero el aviso quedó en otra pantalla que la persona no veía. Con otro pedido solo quitó tres separadores, mientras su explicación describía un cambio mucho mayor. Por eso separé la revisión del modelo: un validador externo compara cada interfaz con las reglas, y la explicación de la IA la guardé solo como dato auxiliar.</p></div>
+ <figure><div class="marco"><img src="/reglas/img/fig14.webp" alt="Dos respuestas de la IA al mismo pedido: un aviso que no se ve y un salto directo a adjuntar" loading="lazy"></div><figcaption><b>Figura 14 de la memoria.</b> El mismo pedido, repetido desde el mismo punto. En la segunda respuesta, el aviso quedó en una pantalla que la persona no ve.</figcaption></figure>
+ <div class="tension" role="group" aria-label="La tensión de esta regla"><div class="a">¿Qué dice la IA que hizo?</div><div class="vs">frente a</div><div class="b">¿Qué se ve en la interfaz?</div></div>
+ <p class="principio">En mis prototipos, la IA que genera no pudo ser su propia verificadora.</p>
+ <div class="practica"><b>En la práctica</b>Compara siempre lo que la IA dice con lo que quedó en pantalla, y revisa con algo que no sea el mismo modelo.</div>
+ <p class="fuente">En la memoria: 5.2, 5.3 (Resultado 4) y 6.7.</p>
+ <nav class="pager" aria-label="Reglas"><a rel="prev" href="/reglas/06-lo-que-no-puede-fallar/"><small>Anterior</small><strong>Lo que no puede fallar, que lo resuelva el sistema</strong></a><a class="sig" rel="next" href="/reglas/08-tus-reglas/"><small>Siguiente</small><strong>Tus reglas también se equivocan</strong></a></nav>
+</article></div></main>
+<footer class="pie"><div class="wrap in"><span>Victoria Grez, memoria de título, Diseño UDD, 2026</span><span>Profesores guía: Francisco Javier Fuentes Oppliger y Francisco Javier Zamorano Urrutia</span></div></footer>
+<dialog id="zoom" aria-label="Figura ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></dialog>
+<script>
+(function(){var d=document.getElementById('zoom'),di=d.querySelector('img');
+d.querySelector('button').onclick=function(){d.close()};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+document.querySelectorAll('.marco').forEach(function(m){var im=m.querySelector('img');m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Ampliar figura');
+ function abrir(){di.src=im.src;di.alt=im.alt;d.showModal()} m.onclick=abrir;m.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}};});
+document.addEventListener('keydown',function(e){if(d.open||e.target.closest('input,textarea,.marco'))return;
+ var a=e.key==='ArrowRight'?document.querySelector('a[rel=next]'):e.key==='ArrowLeft'?document.querySelector('a[rel=prev]'):null;if(a)location.href=a.href});})();
+</script>
+</body></html>

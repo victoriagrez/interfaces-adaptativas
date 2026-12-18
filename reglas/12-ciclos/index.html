@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diseña en ciclos | Diseñar para la IA</title><meta name="description" content="Escribo una condición y lo que espero, observo lo que produce la IA, reviso la condición y vuelvo a probar.">
+<meta property="og:title" content="Diseña en ciclos | Diseñar para la IA"><meta property="og:description" content="Escribo una condición y lo que espero, observo lo que produce la IA, reviso la condición y vuelvo a probar.">
+<link rel="icon" href="/reglas/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#ffffff">
+<meta property="og:image" content="https://interfaces-adaptativas.vercel.app/reglas/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/reglas/estilo.css"></head>
+<body><header class="top"><div class="in"><a class="brand" href="/reglas/">Diseñar para la <span class="ia">IA</span></a><nav aria-label="Secciones"><a href="/reglas/" aria-current="page">Reglas</a><a href="/anexos/">Anexos</a><a href="/">Proyecto</a></nav></div><div class="barra" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="92"><i style="width:92.3%"></i></div></header>
+<main>
+<div class="wrap"><article class="regla narrow">
+ <div class="migas"><a href="/reglas/#indice">Índice</a><span>Regla 12 de 12</span></div>
+ <a class="grp" href="/reglas/#emerger"><span class="ins Ab" aria-hidden="true">✦</span>Dejar emerger</a>
+ <span class="num" aria-hidden="true">12</span>
+ <h1>Diseña en ciclos</h1>
+ <p class="lead">Escribo una condición y lo que espero, observo lo que produce la IA, reviso la condición y vuelvo a probar.</p>
+ <div class="cuerpo"><p>Mi trabajo se pareció menos a dibujar pantallas y más a un ciclo. Hice cuatro prototipos, y cada uno salió de lo que mostró el anterior. Para entender qué causaba cada diferencia, cambié una sola cosa a la vez y escribí lo que esperaba antes de probar, para no acomodar después la interpretación a lo que salió.</p><p>También guardé todas las corridas, incluidas las fallidas. Así pude volver a dibujar una interfaz guardada con otro sistema, o validarla otra vez con reglas nuevas, sin llamar a la IA, y saber que la diferencia venía de mis decisiones y no del modelo.</p></div>
+ <figure><div class="marco"><img src="/reglas/img/fig05.webp" alt="Los cuatro prototipos P0 a P3, cada uno con su pregunta y lo que mostró" loading="lazy"></div><figcaption><b>Figura 5 de la memoria.</b> Los cuatro prototipos como vueltas de un ciclo de research through design.</figcaption></figure>
+ <div class="tension" role="group" aria-label="La tensión de esta regla"><div class="a">¿Qué esperaba?</div><div class="vs">frente a</div><div class="b">¿Qué pasó?</div></div>
+ <p class="principio">La primera versión casi nunca está bien: hay que iterarla.</p>
+ <div class="practica"><b>En la práctica</b>Cambia una sola cosa a la vez, escribe lo que esperas antes de probar y guarda todo, también lo que falla.</div>
+ <p class="fuente">En la memoria: 3.1, 3.4, 3.5 y 6.4.</p>
+ <nav class="pager" aria-label="Reglas"><a rel="prev" href="/reglas/11-no-siempre/"><small>Anterior</small><strong>Adaptar no siempre es mejor</strong></a><a class="sig" rel="next" href="/reglas/cierre/"><small>Para terminar</small><strong>El rol no desaparece, se desplaza</strong></a></nav>
+</article></div></main>
+<footer class="pie"><div class="wrap in"><span>Victoria Grez, memoria de título, Diseño UDD, 2026</span><span>Profesores guía: Francisco Javier Fuentes Oppliger y Francisco Javier Zamorano Urrutia</span></div></footer>
+<dialog id="zoom" aria-label="Figura ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></dialog>
+<script>
+(function(){var d=document.getElementById('zoom'),di=d.querySelector('img');
+d.querySelector('button').onclick=function(){d.close()};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+document.querySelectorAll('.marco').forEach(function(m){var im=m.querySelector('img');m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Ampliar figura');
+ function abrir(){di.src=im.src;di.alt=im.alt;d.showModal()} m.onclick=abrir;m.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}};});
+document.addEventListener('keydown',function(e){if(d.open||e.target.closest('input,textarea,.marco'))return;
+ var a=e.key==='ArrowRight'?document.querySelector('a[rel=next]'):e.key==='ArrowLeft'?document.querySelector('a[rel=prev]'):null;if(a)location.href=a.href});})();
+</script>
+</body></html>

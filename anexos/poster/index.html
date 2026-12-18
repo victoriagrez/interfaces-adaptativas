@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Póster de la feria | Anexo A, Victoria Grez</title><meta name="description" content="Póster de la feria">
+<meta property="og:title" content="Póster de la feria | Anexo A, Victoria Grez"><meta property="og:description" content="Póster de la feria">
+<link rel="icon" href="/reglas/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#ffffff">
+<meta property="og:image" content="https://interfaces-adaptativas.vercel.app/reglas/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/anexos/estilo.css"></head>
+<body><header class="top"><div class="in"><a class="brand" href="/reglas/">Diseñar para la <span class="ia">IA</span></a><nav aria-label="Secciones"><a href="/reglas/">Reglas</a><a href="/anexos/" aria-current="page">Anexos</a><a href="/">Proyecto</a></nav></div></header>
+<main><div class="wrap"><article class="anx narrow doc">
+ <div class="migas"><a href="/anexos/">Anexo A</a><span>Anexo A.6</span></div>
+ <h1>Póster de la feria</h1>
+ <p>El póster que presenté en la feria del 5 de noviembre de 2026. En la feria no usé el prototipo con visitantes: mostré la comparación de dos interfaces generadas para personas opuestas.</p>
+<p><a href="/anexos/poster/Afiche_VictoriaGrez.pdf"><img src="/anexos/poster/afiche_vista.jpg" alt="Póster «Interfaces adaptativas generadas con IA»" style="border:1px solid var(--line);border-radius:12px;max-width:520px;width:100%"></a></p>
+<p><a class="btn" href="/anexos/poster/Afiche_VictoriaGrez.pdf">Abrir el PDF</a></p>
+<p class="nota">El póster es de octubre: muestra P2. Lo que pasó después (P3 y las pruebas con personas) está en la memoria y en las <a href="/reglas/">reglas</a>.</p>
+ <nav class="pager" aria-label="Anexos"><a rel="prev" href="/anexos/fotos/"><small>Anterior</small><strong>A.5 Fotos de las sesiones</strong></a><a class="sig" rel="next" href="/anexos/corridas/"><small>Siguiente</small><strong>Registro de corridas y pauta de revisión</strong></a></nav>
+</article></div></main>
+<footer class="pie"><div class="wrap in"><span>Victoria Grez, memoria de título, Diseño UDD, 2026</span><span>Profesores guía: Francisco Javier Fuentes Oppliger y Francisco Javier Zamorano Urrutia</span></div></footer>
+<dialog id="zoom" aria-label="Figura ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></dialog>
+<script>
+(function(){var d=document.getElementById('zoom'),di=d.querySelector('img');
+d.querySelector('button').onclick=function(){d.close()};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+document.querySelectorAll('.marco').forEach(function(m){var im=m.querySelector('img');m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Ampliar figura');
+ function abrir(){di.src=im.src;di.alt=im.alt;d.showModal()} m.onclick=abrir;m.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}};});
+document.addEventListener('keydown',function(e){if(d.open||e.target.closest('input,textarea,.marco'))return;
+ var a=e.key==='ArrowRight'?document.querySelector('a[rel=next]'):e.key==='ArrowLeft'?document.querySelector('a[rel=prev]'):null;if(a)location.href=a.href});})();
+</script>
+</body></html>

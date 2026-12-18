@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hay cosas que solo se ven usando | Diseñar para la IA</title><meta name="description" content="Una interfaz puede cumplir todas tus reglas y aun así no servirle a una persona.">
+<meta property="og:title" content="Hay cosas que solo se ven usando | Diseñar para la IA"><meta property="og:description" content="Una interfaz puede cumplir todas tus reglas y aun así no servirle a una persona.">
+<link rel="icon" href="/reglas/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#ffffff">
+<meta property="og:image" content="https://interfaces-adaptativas.vercel.app/reglas/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/reglas/estilo.css"></head>
+<body><header class="top"><div class="in"><a class="brand" href="/reglas/">Diseñar para la <span class="ia">IA</span></a><nav aria-label="Secciones"><a href="/reglas/" aria-current="page">Reglas</a><a href="/anexos/">Anexos</a><a href="/">Proyecto</a></nav></div><div class="barra" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="69"><i style="width:69.2%"></i></div></header>
+<main>
+<div class="wrap"><article class="regla narrow">
+ <div class="migas"><a href="/reglas/#indice">Índice</a><span>Regla 9 de 12</span></div>
+ <a class="grp" href="/reglas/#emerger"><span class="ins Ab" aria-hidden="true">✦</span>Dejar emerger</a>
+ <span class="num" aria-hidden="true">9</span>
+ <h1>Hay cosas que solo se ven usando</h1>
+ <p class="lead">Una interfaz puede cumplir todas tus reglas y aun así no servirle a una persona.</p>
+ <div class="cuerpo"><p>Una de mis interfaces salió con cero errores y permitía entregar, pero la IA no usó el componente de requisito: escribió cada requisito como texto suelto y la persona perdía el estado de cada uno. Ninguna regla lo exigía, así que el validador no lo vio. Al probarla, además, pude entregar con archivos cruzados entre requisitos. Lo encontré usándola, no leyendo el reporte.</p><p>Con personas pasó lo mismo. Ni el validador ni mi revisión me habrían dicho que el panel compacto confundía, que la interfaz se sentía homogénea o que la gente se preguntaba por sus archivos. Por eso evalúo en tres capas y las leo juntas: ¿la IA siguió mis reglas?, ¿alcanzó para un buen diseño?, ¿la persona logra la tarea?</p></div>
+ <figure><div class="marco"><img src="/reglas/img/sesion.jpg" alt="Una persona responde la encuesta final en el computador durante una sesión de prueba" loading="lazy"></div><figcaption><b>Figura 18 de la memoria.</b> Sesiones con personas: dos pilotos y ocho sesiones presenciales.</figcaption></figure>
+ <div class="tension" role="group" aria-label="La tensión de esta regla"><div class="a">¿Cumple mis reglas?</div><div class="vs">frente a</div><div class="b">¿Le sirve a la persona?</div></div>
+ <p class="principio">Probar con personas no es un paso final: es la parte del ciclo que te dice qué ajustar.</p>
+ <div class="practica"><b>En la práctica</b>Antes de dar por buena una interfaz generada, úsala tú, y después mira usarla a alguien que no conoce el proyecto.</div>
+ <p class="fuente">En la memoria: 3.6, 5.3 (Resultado 5), 6.3 y 6.6.</p>
+ <nav class="pager" aria-label="Reglas"><a rel="prev" href="/reglas/08-tus-reglas/"><small>Anterior</small><strong>Tus reglas también se equivocan</strong></a><a class="sig" rel="next" href="/reglas/10-que-se-note/"><small>Siguiente</small><strong>Si puede adaptarse, que se note</strong></a></nav>
+</article></div></main>
+<footer class="pie"><div class="wrap in"><span>Victoria Grez, memoria de título, Diseño UDD, 2026</span><span>Profesores guía: Francisco Javier Fuentes Oppliger y Francisco Javier Zamorano Urrutia</span></div></footer>
+<dialog id="zoom" aria-label="Figura ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></dialog>
+<script>
+(function(){var d=document.getElementById('zoom'),di=d.querySelector('img');
+d.querySelector('button').onclick=function(){d.close()};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+document.querySelectorAll('.marco').forEach(function(m){var im=m.querySelector('img');m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Ampliar figura');
+ function abrir(){di.src=im.src;di.alt=im.alt;d.showModal()} m.onclick=abrir;m.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}};});
+document.addEventListener('keydown',function(e){if(d.open||e.target.closest('input,textarea,.marco'))return;
+ var a=e.key==='ArrowRight'?document.querySelector('a[rel=next]'):e.key==='ArrowLeft'?document.querySelector('a[rel=prev]'):null;if(a)location.href=a.href});})();
+</script>
+</body></html>

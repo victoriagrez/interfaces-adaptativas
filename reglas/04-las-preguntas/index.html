@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Las preguntas también se diseñan | Diseñar para la IA</title><meta name="description" content="Lo que se le pregunta a la persona es la puerta de entrada de la adaptación.">
+<meta property="og:title" content="Las preguntas también se diseñan | Diseñar para la IA"><meta property="og:description" content="Lo que se le pregunta a la persona es la puerta de entrada de la adaptación.">
+<link rel="icon" href="/reglas/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#ffffff">
+<meta property="og:image" content="https://interfaces-adaptativas.vercel.app/reglas/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/reglas/estilo.css"></head>
+<body><header class="top"><div class="in"><a class="brand" href="/reglas/">Diseñar para la <span class="ia">IA</span></a><nav aria-label="Secciones"><a href="/reglas/" aria-current="page">Reglas</a><a href="/anexos/">Anexos</a><a href="/">Proyecto</a></nav></div><div class="barra" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="31"><i style="width:30.8%"></i></div></header>
+<main>
+<div class="wrap"><article class="regla narrow">
+ <div class="migas"><a href="/reglas/#indice">Índice</a><span>Regla 4 de 12</span></div>
+ <a class="grp" href="/reglas/#definir"><span class="ins F" aria-hidden="true">F</span>Definir</a>
+ <span class="num" aria-hidden="true">4</span>
+ <h1>Las preguntas también se diseñan</h1>
+ <p class="lead">Lo que se le pregunta a la persona es la puerta de entrada de la adaptación.</p>
+ <div class="cuerpo"><p>En mis pruebas, la IA adaptaba la interfaz a partir de tres preguntas: familiaridad, tiempo y si la persona quería que la guiaran. La mitad de las personas sintió la interfaz solo «más o menos» pensada para ella, y varias apuntaron a lo mismo: las preguntas eran pocas, breves, y una («¿Cómo prefieres avanzar?») no se entendía.</p><p>Con tres preguntas, la IA tiene poco desde dónde adaptar, y la persona tampoco percibe que lo que respondió cambió algo. Además, la familiaridad cambió poco el resultado. Lo que sí cambió la experiencia fue preferir hacerlo sola, que es una pregunta sobre cómo quiere trabajar la persona y no sobre cuánto sabe.</p></div>
+ <figure><div class="marco"><img src="/reglas/img/fig19.webp" alt="Gráficos de facilidad y de si la interfaz se sintió pensada para cada persona, con tres citas" loading="lazy"></div><figcaption><b>Figura 19 de la memoria.</b> Lo que respondieron las ocho personas al terminar la entrega.</figcaption></figure>
+ <div class="tension" role="group" aria-label="La tensión de esta regla"><div class="a">¿Qué le pregunto?</div><div class="vs">frente a</div><div class="b">¿Qué puede hacer la IA con la respuesta?</div></div>
+ <p class="principio">Si una pregunta no se entiende, la IA adapta a partir de una respuesta que no dice lo que la persona quería decir.</p>
+ <div class="practica"><b>En la práctica</b>Prueba tus preguntas con personas antes que la interfaz. Que sean pocas no basta: tienen que darle a la IA algo desde dónde adaptar.</div>
+ <p class="fuente">En la memoria: 5.5 y 6.6.</p>
+ <nav class="pager" aria-label="Reglas"><a rel="prev" href="/reglas/03-lo-estable/"><small>Anterior</small><strong>Lo estable también se diseña</strong></a><a class="sig" rel="next" href="/reglas/05-cada-decision/"><small>Siguiente</small><strong>Cada decisión tiene un nivel</strong></a></nav>
+</article></div></main>
+<footer class="pie"><div class="wrap in"><span>Victoria Grez, memoria de título, Diseño UDD, 2026</span><span>Profesores guía: Francisco Javier Fuentes Oppliger y Francisco Javier Zamorano Urrutia</span></div></footer>
+<dialog id="zoom" aria-label="Figura ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></dialog>
+<script>
+(function(){var d=document.getElementById('zoom'),di=d.querySelector('img');
+d.querySelector('button').onclick=function(){d.close()};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+document.querySelectorAll('.marco').forEach(function(m){var im=m.querySelector('img');m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Ampliar figura');
+ function abrir(){di.src=im.src;di.alt=im.alt;d.showModal()} m.onclick=abrir;m.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}};});
+document.addEventListener('keydown',function(e){if(d.open||e.target.closest('input,textarea,.marco'))return;
+ var a=e.key==='ArrowRight'?document.querySelector('a[rel=next]'):e.key==='ArrowLeft'?document.querySelector('a[rel=prev]'):null;if(a)location.href=a.href});})();
+</script>
+</body></html>

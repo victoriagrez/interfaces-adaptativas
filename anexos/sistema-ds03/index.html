@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema de diseño DS-03 | Anexo A, Victoria Grez</title><meta name="description" content="Sistema de diseño DS-03">
+<meta property="og:title" content="Sistema de diseño DS-03 | Anexo A, Victoria Grez"><meta property="og:description" content="Sistema de diseño DS-03">
+<link rel="icon" href="/reglas/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#ffffff">
+<meta property="og:image" content="https://interfaces-adaptativas.vercel.app/reglas/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/anexos/estilo.css"></head>
+<body><header class="top"><div class="in"><a class="brand" href="/reglas/">Diseñar para la <span class="ia">IA</span></a><nav aria-label="Secciones"><a href="/reglas/">Reglas</a><a href="/anexos/" aria-current="page">Anexos</a><a href="/">Proyecto</a></nav></div></header>
+<main><div class="wrap"><article class="anx narrow doc">
+ <div class="migas"><a href="/anexos/">Anexo A</a><span>Anexo A.1</span></div>
+ <h1>Sistema de diseño DS-03</h1>
+ <p>DS-03 es el sistema de diseño del prototipo final (P3). Define lo que fijo yo (los fundamentos y los componentes) y las opciones entre las que elige la IA: recorrido, densidad y acompañamiento, que dan 3 × 2 × 3 = 18 combinaciones. La base la generé con Figma Make a partir de mi encargo; después la revisé, la corregí y rearmé los componentes por partes.</p>
+<div class="acciones"><a class="btn" href="/anexos/ds03/">Abrir la documentación</a><a class="btn sec" href="/anexos/ds03/Anexo_DS03_documentacion_completa.pdf" download>Descargar PDF (48 páginas)</a></div>
+<h2>Secciones</h2>
+<ul><li><a href="/anexos/ds03/?p=fundamentos">Fundamentos</a></li><li><a href="/anexos/ds03/?p=principios">Principios</a></li><li><a href="/anexos/ds03/?p=atomos">Átomos</a></li><li><a href="/anexos/ds03/?p=moleculas">Moléculas</a></li><li><a href="/anexos/ds03/?p=organismos">Organismos</a></li><li><a href="/anexos/ds03/?p=libreria">Librería de componentes</a></li><li><a href="/anexos/ds03/?p=experiencia">Marco de experiencia</a></li><li><a href="/anexos/ds03/?p=reglas">Reglas de combinación</a></li><li><a href="/anexos/ds03/?p=recorridos">Recorridos completos</a></li></ul>
+<h2>Cómo leerla junto a la memoria</h2>
+<div class="tabla"><table><thead><tr><th>En DS-03</th><th>En la memoria</th><th>Quién decide</th></tr></thead><tbody>
+<tr><td><code>INVARIANT</code></td><td><span class="ins F">F</span> Fija</td><td>La diseñadora. No cambia.</td></tr>
+<tr><td><code>CONSTRAINED</code></td><td><span class="ins Ac">Ac</span> Acotada</td><td>La IA elige entre opciones que definí.</td></tr>
+<tr><td><code>OPEN</code></td><td><span class="ins Ab">✦</span> Abierta</td><td>La IA la escribe.</td></tr>
+<tr><td><code>SISTEMA</code></td><td><span class="ins S">S</span> Sistema</td><td>Se calcula y se dibuja sola.</td></tr></tbody></table></div>
+<ul><li>En DS-03, ✦ es el ícono de la guía. En las figuras de la memoria, ✦ marca lo que hace la IA.</li>
+<li>El verde de éxito (<code>#1E7F55</code>) tiene 4,33:1 de contraste sobre blanco: no llega a AA en texto normal. Es una limitación conocida de esta versión.</li></ul>
+ <nav class="pager" aria-label="Anexos"><a rel="prev" href="/anexos/"><small>Anterior</small><strong>Índice del Anexo A</strong></a><a class="sig" rel="next" href="/anexos/brief/"><small>Siguiente</small><strong>A.2 Brief para la IA</strong></a></nav>
+</article></div></main>
+<footer class="pie"><div class="wrap in"><span>Victoria Grez, memoria de título, Diseño UDD, 2026</span><span>Profesores guía: Francisco Javier Fuentes Oppliger y Francisco Javier Zamorano Urrutia</span></div></footer>
+<dialog id="zoom" aria-label="Figura ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></dialog>
+<script>
+(function(){var d=document.getElementById('zoom'),di=d.querySelector('img');
+d.querySelector('button').onclick=function(){d.close()};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+document.querySelectorAll('.marco').forEach(function(m){var im=m.querySelector('img');m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Ampliar figura');
+ function abrir(){di.src=im.src;di.alt=im.alt;d.showModal()} m.onclick=abrir;m.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}};});
+document.addEventListener('keydown',function(e){if(d.open||e.target.closest('input,textarea,.marco'))return;
+ var a=e.key==='ArrowRight'?document.querySelector('a[rel=next]'):e.key==='ArrowLeft'?document.querySelector('a[rel=prev]'):null;if(a)location.href=a.href});})();
+</script>
+</body></html>

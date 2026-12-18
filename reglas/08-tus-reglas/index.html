@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tus reglas también se equivocan | Diseñar para la IA</title><meta name="description" content="Muchos «errores del modelo» venían de mis propias reglas.">
+<meta property="og:title" content="Tus reglas también se equivocan | Diseñar para la IA"><meta property="og:description" content="Muchos «errores del modelo» venían de mis propias reglas.">
+<link rel="icon" href="/reglas/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#ffffff">
+<meta property="og:image" content="https://interfaces-adaptativas.vercel.app/reglas/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/reglas/estilo.css"></head>
+<body><header class="top"><div class="in"><a class="brand" href="/reglas/">Diseñar para la <span class="ia">IA</span></a><nav aria-label="Secciones"><a href="/reglas/" aria-current="page">Reglas</a><a href="/anexos/">Anexos</a><a href="/">Proyecto</a></nav></div><div class="barra" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="62"><i style="width:61.5%"></i></div></header>
+<main>
+<div class="wrap"><article class="regla narrow">
+ <div class="migas"><a href="/reglas/#indice">Índice</a><span>Regla 8 de 12</span></div>
+ <a class="grp" href="/reglas/#delegar"><span class="ins Ac" aria-hidden="true">Ac</span>Delegar</a>
+ <span class="num" aria-hidden="true">8</span>
+ <h1>Tus reglas también se equivocan</h1>
+ <p class="lead">Muchos «errores del modelo» venían de mis propias reglas.</p>
+ <div class="cuerpo"><p>Volví a validar 16 interfaces cambiando solo una regla mía, la que decía qué puede ir dentro de una tarjeta, y los errores bajaron de 106 a 42, sin llamar otra vez a la IA. En el banco de la feria, revisar tres reglas y pasarle la confirmación al sistema los bajó de 38 a 6. Una regla del encabezado incluso bloqueó un pedido razonable: volver a subir la entrega.</p><p>Y apareció una paradoja: mientras más intentaba controlar la generación, más interfaces válidas rechazaba. Por eso separé las reglas en bloqueantes, las que tocan el núcleo de la tarea, y corregibles, las de detalles fuera de lugar que el sistema puede ocultar sin borrar.</p></div>
+ <figure><div class="marco"><img src="/reglas/img/fig13.webp" alt="Dos gráficos de barras: errores con la regla de card original y ampliada, y errores del banco según la versión de las reglas" loading="lazy"></div><figcaption><b>Figura 13 de la memoria.</b> Revisar mis reglas redujo los errores: de 106 a 42 con la regla de card, y de 38 a 6 en el banco.</figcaption></figure>
+ <div class="tension" role="group" aria-label="La tensión de esta regla"><div class="a">¿Cuánto controlo?</div><div class="vs">frente a</div><div class="b">¿Cuánta libertad le quita cada regla?</div></div>
+ <p class="principio">Diseñar las reglas también es decidir cuánto pesa cada una.</p>
+ <div class="practica"><b>En la práctica</b>Cuando la IA rompe la misma regla una y otra vez, revisa la regla antes de exigirle más al modelo.</div>
+ <p class="fuente">En la memoria: 5.3 (Resultados 2 y 6), 5.4 (Resultado 9) y 6.2.</p>
+ <nav class="pager" aria-label="Reglas"><a rel="prev" href="/reglas/07-autorreporte/"><small>Anterior</small><strong>No le creas al autorreporte</strong></a><a class="sig" rel="next" href="/reglas/09-usando/"><small>Siguiente</small><strong>Hay cosas que solo se ven usando</strong></a></nav>
+</article></div></main>
+<footer class="pie"><div class="wrap in"><span>Victoria Grez, memoria de título, Diseño UDD, 2026</span><span>Profesores guía: Francisco Javier Fuentes Oppliger y Francisco Javier Zamorano Urrutia</span></div></footer>
+<dialog id="zoom" aria-label="Figura ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></dialog>
+<script>
+(function(){var d=document.getElementById('zoom'),di=d.querySelector('img');
+d.querySelector('button').onclick=function(){d.close()};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+document.querySelectorAll('.marco').forEach(function(m){var im=m.querySelector('img');m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Ampliar figura');
+ function abrir(){di.src=im.src;di.alt=im.alt;d.showModal()} m.onclick=abrir;m.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}};});
+document.addEventListener('keydown',function(e){if(d.open||e.target.closest('input,textarea,.marco'))return;
+ var a=e.key==='ArrowRight'?document.querySelector('a[rel=next]'):e.key==='ArrowLeft'?document.querySelector('a[rel=prev]'):null;if(a)location.href=a.href});})();
+</script>
+</body></html>

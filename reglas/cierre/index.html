@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El rol no desaparece, se desplaza | Diseñar para la IA</title><meta name="description" content="La IA acelera mucho y construye una buena base, pero en mis prototipos no supo cuándo una interfaz estaba terminada. Eso lo decide alguien con ojo de diseño.">
+<meta property="og:title" content="El rol no desaparece, se desplaza | Diseñar para la IA"><meta property="og:description" content="La IA acelera mucho y construye una buena base, pero en mis prototipos no supo cuándo una interfaz estaba terminada. Eso lo decide alguien con ojo de diseño.">
+<link rel="icon" href="/reglas/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#ffffff">
+<meta property="og:image" content="https://interfaces-adaptativas.vercel.app/reglas/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/reglas/estilo.css"></head>
+<body><header class="top"><div class="in"><a class="brand" href="/reglas/">Diseñar para la <span class="ia">IA</span></a><nav aria-label="Secciones"><a href="/reglas/" aria-current="page">Reglas</a><a href="/anexos/">Anexos</a><a href="/">Proyecto</a></nav></div><div class="barra" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i style="width:100.0%"></i></div></header>
+<main>
+<div class="wrap"><article class="regla narrow">
+ <div class="migas"><a href="/reglas/#indice">Índice</a><span>Para terminar</span></div>
+ <h1>El rol no desaparece, se desplaza</h1>
+ <p class="lead">La IA acelera mucho y construye una buena base, pero en mis prototipos no supo cuándo una interfaz estaba terminada. Eso lo decide alguien con ojo de diseño.</p>
+ <div class="cuerpo"><p>Después de este proyecto creo que la IA reemplaza a quien diseña solo hasta cierto punto. Puede simular lo que hace una diseñadora, acelerar el proceso y hasta generar una interfaz completa desde cero. Pero no se dio cuenta de las combinaciones que confundían, de los problemas de accesibilidad ni de lo que se veía repetitivo. Esos errores los detecté yo, mirando la interfaz y probándola con personas.</p><p>Quién diseña depende de cuánto diseño hubo antes de la instrucción. Si alguien pide una interfaz sin intención, sin propósito ni referentes, la IA diseña a partir de lo que ya existe. Cuando hay un sistema detrás, el trabajo se reparte: la diseñadora define lo visual y la experiencia que se puede ofrecer, la IA propone el recorrido, el orden y los textos, el sistema asegura lo que no puede fallar y la persona muestra si la adaptación tiene sentido.</p><p>Y si algún día la IA llegara a diseñar sola, alguien tendría que diseñar a la IA.</p></div>
+ <div class="practica" style="background:var(--lav-t);margin-top:36px"><b>A quien recién empieza</b>A quien recién empieza a diseñar interfaces le diría que use la IA, pero que no aprenda solo de ella. Las heurísticas de Nielsen, las reglas de usabilidad, la jerarquía, la consistencia y entender el propósito de una interfaz siguen siendo la base. Hoy valen todavía más, porque son las que permiten juzgar lo que la IA propone. Ese criterio, saber qué combina, qué sobra y qué transmite una interfaz, es lo que sigue siendo nuestro.</div>
+ <h2 style="font-size:28px;margin:56px 0 16px">Cómo leer estas reglas</h2>
+ <p>Estas reglas salen de una exploración con research through design: un solo caso, una tarea concreta, casi todo con un modelo (Gemini 2.5 Flash) y diez personas. Son propuestas para examinar y volver a probar, no reglas generales. El procedimiento, el sistema de diseño, el brief y el registro de corridas están en los anexos, para que otra persona pueda repetir las pruebas con modelos nuevos.</p>
+ <div class="acciones" style="margin-top:20px"><a class="btn" href="/anexos/">Ver los anexos</a><a class="btn sec" href="/reglas/#indice">Volver al índice</a></div>
+ <h2 style="font-size:22px;margin:56px 0 12px">Para citar</h2>
+ <p style="font-size:16px;color:var(--sec)">Grez, V. (2026). <i>Diseñar para la IA: qué se define, qué se delega y qué se deja emerger cuando una interfaz se genera con inteligencia artificial</i> [Memoria de título, Facultad de Diseño, Universidad del Desarrollo]. https://interfaces-adaptativas.vercel.app/reglas/</p>
+ <p class="fuente">En la memoria: 6.7, 6.9 y capítulo 7.</p>
+ <nav class="pager" aria-label="Reglas"><a rel="prev" href="/reglas/12-ciclos/"><small>Anterior</small><strong>Diseña en ciclos</strong></a><a class="sig" href="/reglas/"><small>Volver al inicio</small><strong>Diseñar para la IA</strong></a></nav>
+</article></div></main>
+<footer class="pie"><div class="wrap in"><span>Victoria Grez, memoria de título, Diseño UDD, 2026</span><span>Profesores guía: Francisco Javier Fuentes Oppliger y Francisco Javier Zamorano Urrutia</span></div></footer>
+<dialog id="zoom" aria-label="Figura ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""></dialog>
+<script>
+(function(){var d=document.getElementById('zoom'),di=d.querySelector('img');
+d.querySelector('button').onclick=function(){d.close()};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+document.querySelectorAll('.marco').forEach(function(m){var im=m.querySelector('img');m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label','Ampliar figura');
+ function abrir(){di.src=im.src;di.alt=im.alt;d.showModal()} m.onclick=abrir;m.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}};});
+document.addEventListener('keydown',function(e){if(d.open||e.target.closest('input,textarea,.marco'))return;
+ var a=e.key==='ArrowRight'?document.querySelector('a[rel=next]'):e.key==='ArrowLeft'?document.querySelector('a[rel=prev]'):null;if(a)location.href=a.href});})();
+</script>
+</body></html>
